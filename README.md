@@ -1,4 +1,4 @@
-# ASED
+
 
 ## 1. Generate prisma
 ```
